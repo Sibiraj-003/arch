@@ -1,0 +1,97 @@
+Create a professional, clean, competition-ready system architecture diagram for a project titled "AI-Native Linux Guardian".
+
+The system is ONE unified AI-powered Linux runtime intelligence platform that combines FIVE integrated capabilities:
+1. AI System Guardian
+2. Kernel/Runtime Anomaly Detection
+3. AI Security Watchdog
+4. Adaptive Resource Manager
+5. Intelligent Process Manager
+
+Design the architecture as a clear left-to-right flow with layered components.
+
+LEFT SIDE:
+"Linux-Based System"
+- Linux Kernel
+- Processes
+- CPU
+- Memory
+- Storage / I/O
+- Network
+- System Calls
+- Kernel Events
+
+Then show:
+"Kernel & Runtime Observability Layer"
+- eBPF
+- Kernel Telemetry
+- System Metrics
+- Process Events
+- System Logs
+- Network Events
+
+Then:
+"AI-Native Intelligence Engine" as the central core.
+Inside this layer show:
+- Behavior Baseline & Learning
+- Real-Time AI Analysis
+- Correlation Engine
+- Risk & Performance Scoring
+- Explainable AI
+
+From the central AI engine, branch into FIVE clearly labeled modules:
+1. AI System Guardian
+   - Overall Runtime Monitoring
+   - System Health Intelligence
+
+2. Kernel/Runtime Anomaly Detection
+   - Behavioral Anomaly Detection
+   - Baseline Deviation Analysis
+
+3. AI Security Watchdog
+   - Suspicious Process Detection
+   - Threat/Risk Analysis
+   - Security Recommendations
+
+4. Adaptive Resource Manager
+   - CPU Optimization
+   - Memory Optimization
+   - I/O Optimization
+
+5. Intelligent Process Manager
+   - Process Behavior Analysis
+   - Priority Recommendation
+   - Workload Optimization
+
+Merge all five modules into:
+"Unified Decision & Explainability Layer"
+- Root Cause Analysis
+- Risk Score
+- Performance Impact
+- Explainable Insights
+- Recommended Action
+
+Then flow into:
+"Safe Response & Management"
+- Alert Administrator
+- Recommend Action
+- Apply Safe Optimization
+- Monitor Result
+- Rollback if Necessary
+
+Show a feedback arrow from "Safe Response & Management" back to "Linux Kernel / Runtime Observability" to represent continuous learning and monitoring.
+
+IMPORTANT:
+- Clearly communicate that all FIVE capabilities are part of ONE unified system, not five separate products.
+- Highlight the central AI-Native Intelligence Engine as the brain of the system.
+- Use professional technology/hackathon architecture style.
+- Use clean rectangular boxes, arrows, layers, and minimal icons.
+- Make all labels highly readable.
+- Use a modern blue/green technology color palette.
+- White or very light background.
+- No unnecessary decorative elements.
+- No people, no laptops, no stock-photo elements.
+- No code screenshots.
+- Correct spelling and exact project title.
+- 16:9 landscape format.
+- High resolution.
+- Suitable for direct inclusion in a national-level hackathon PPT and submission form.
